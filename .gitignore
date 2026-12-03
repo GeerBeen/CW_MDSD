@@ -1,0 +1,45 @@
+# ==========================================
+# Tracking, Diagrams & Coursework Reports
+# ==========================================
+[Tt]racking/
+
+# ==========================================
+# Gradle & Build Outputs
+# ==========================================
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+output.json
+
+# ==========================================
+# Android Studio / IntelliJ IDEA
+# ==========================================
+*.iml
+.idea/
+.kotlin/
+
+# ==========================================
+# Local & Sensitive Configuration
+# ==========================================
+local.properties
+*.jks
+*.keystore
+
+# ==========================================
+# OS & Temporary Files
+# ==========================================
+.DS_Store
+Thumbs.db
+*.hprof
+*.log
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
